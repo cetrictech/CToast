@@ -1,0 +1,26 @@
+.toast-top-enter-active,
+.toast-top-leave-active,
+.toast-bottom-enter-active,
+.toast-bottom-leave-active {
+  transition: all 0.35s ease;
+}
+
+.toast-top-enter-from {
+  opacity: 0;
+  transform: translateY(-20px);
+}
+
+.toast-top-leave-to {
+  opacity: 0;
+  transform: translateY(-20px);
+}
+
+.toast-bottom-enter-from {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.toast-bottom-leave-to {
+  opacity: 0;
+  transform: translateY(20px);
+}
